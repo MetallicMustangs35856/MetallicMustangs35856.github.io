@@ -3,6 +3,7 @@ header {
   position: fixed;
   top: 0;
   background: var(--secondaryColor);
+  z-index: 100;
 }
 
 #header-inner {
@@ -78,12 +79,16 @@ header {
 }
 
 #main-nav-toggle {
-  display: none;
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
 }
 
-/* Header looks weird at higher resolutions, this attempts to fix it */
 @media (min-width: 2000px) {
   #home-underline {
     margin: .5% 0;
@@ -148,23 +153,40 @@ header {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
-    padding: 6% 20%;
+    gap: 4px;
+    padding: 0 16px;
+    max-height: 100vh;
+    max-height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body:has(#main-nav-toggle:checked) {
+    overflow: hidden;
   }
 
   .main-nav-button-container {
     position: absolute;
-    top: 15px;
-    right: 15px;
+    top: 8px;
+    right: max(8px, env(safe-area-inset-right));
     display: flex;
     gap: 5px;
-    width: 30px;
-    height: 30px;
+    width: 44px;
+    height: 44px;
     cursor: pointer;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     z-index: 5;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  #main-nav-toggle:focus-visible + .main-nav-button-container {
+    outline: 2px solid var(--themeColor);
+    outline-offset: 2px;
+    border-radius: 4px;
   }
 
   .main-nav-button {
@@ -202,8 +224,13 @@ header {
   }
 
   .header-item {
-    font-size: 6vw;
+    font-size: clamp(20px, 5.5vw, 28px);
     width: 100%;
+    padding: 12px 0;
+  }
+
+  #greeting-section, .page-section {
+    margin-top: 60px;
   }
 
 }
