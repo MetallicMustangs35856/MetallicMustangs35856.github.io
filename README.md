@@ -1,25 +1,10 @@
-The repository for hosting our website
+The repository for hosting our team website.
 
-<img src="https://titaniumtigers4829.github.io/images/Titanium%20Tigers%20Logo.webp" alt="logo" width="300"/>
+# [MetallicMustangs35836.github.io](https://MetallicMustangs.github.io/)
+This is the website made for FTC Robotics Team,
+[Team 35856 - Metallic Mustangs](https://MetallicMustangs.github.io/). 
+This website was made from a template provided by [Jackson Elia](https://github.com/JacksonElia), Software Mentor of the [Titanium Tigers (https://TitaniumTigers4829.github.io/), our founding team.
 
-# [TitaniumTigers4829.github.io](https://TitaniumTigers4829.github.io/)
-This is the website I made for my robotics team,
-[Team 4829 - Titanium Tigers](https://www.titaniumtigers4829.com/). 
-This website was made from scratch without a template.
-If you want to use this code for your own website/project, go ahead!
-**Just make sure you credit [me](https://github.com/JacksonElia) or this [website](https://TitaniumTigers4829.github.io/) somewhere.** This website is curretly maintained by members of the Titanium Tigers. 
+This website is curretly maintained by Lead Youth Mentor [Nyasha Singh](https://github.com/nsingh235). 
 
-\
-![image](https://user-images.githubusercontent.com/85963782/204837257-3f9946c4-7596-47b6-8c8f-02860def7816.png)
-
-## Inspiration
-Our old website wasn't in the best condition, so I was asked to make a new one, from scratch. I took inspiration from the original website, but largely made it my own by adding my own style. I tried my best to simplify the old website, condensing the pages from 10, to 5.
-
-## Colors
-I got the colors from their logo and previous website.
-
-| Color                   | Hex              | RGB           | 
-| ----------------------- | ---------------- | ------------- |
-| Main Theme Color        | **#FB9106**      | 251, 145, 6   |
-| Secondary Theme Color   | **#FED8AA**      | 254, 216, 170 |
-| Main Text Color         | **#FFFFFF**      | 255, 255, 255 |
+Please note that this website is currently under construction.
