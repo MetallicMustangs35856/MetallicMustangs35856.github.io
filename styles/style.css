@@ -1,13 +1,13 @@
 :root {
-  --mainColor: #0f0f0f;
-  --secondaryColor: #181818;
-  --tertiaryColor: #b8b8b8;
-  --quaternaryColor: dimgrey;
-  --themeColor: #FB9106;
-  --secondaryThemeColor: #EEC75B;
-  --tertiaryThemeColor: #FED8AA;
-  --blendedColor: #F1AE3D;
-  --filterColor: -50deg;
+  --mainColor: #0E1015;
+  --secondaryColor: #171B22;
+  --tertiaryColor: #D6D9DE;
+  --quaternaryColor: #7E8591;
+  --themeColor: #B00020;
+  --secondaryThemeColor: #D93852;
+  --tertiaryThemeColor: #F5A3B0;
+  --blendedColor: #C71F3A;
+  --filterColor: 0deg;
 
   --mainTextColor: white;
 
